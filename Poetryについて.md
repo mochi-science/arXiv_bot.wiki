@@ -107,3 +107,5 @@ start = "project01:main"
 ```
 
 - 最後に`poetry run start`コマンドを実行する。
+
+参考：[Windows 10 で Python のインストールから Poetry と pyenv の利用](https://qiita.com/kerobot/items/3f4064d5174676080585)
